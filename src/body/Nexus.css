@@ -1,0 +1,769 @@
+/* =========================================
+   NEXUS - NAVY & MINT THEME
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=NTR&display=swap');
+
+.nexus-status,
+.nexus-hint,
+.nexus-inline-game,
+.nexus-game-hud,
+.nexus-game-instructions,
+.nexus-game-mobile-controls {
+  font-family: "NTR", sans-serif;
+}
+
+.nexus-stage {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+  z-index: 900;
+  isolation: isolate;
+  overflow: visible !important;
+  background: transparent !important;
+  pointer-events: none !important;
+  user-select: none;
+  -webkit-user-select: none;
+  visibility: visible !important;
+  opacity: 1 !important;
+  transition: opacity 0.35s ease;
+}
+
+.nexus-stage canvas {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: transparent !important;
+  pointer-events: none !important;
+  cursor: default;
+  outline: none;
+  touch-action: pan-y;
+}
+
+.nexus-stage.nexus-robot-hot canvas {
+  pointer-events: auto !important;
+  touch-action: none;
+}
+
+.nexus-stage.nexus-playing {
+  z-index: 10001 !important;
+  overflow: hidden !important;
+}
+
+.nexus-stage.nexus-playing canvas {
+  pointer-events: none !important;
+  cursor: default;
+  touch-action: none;
+}
+
+/* =========================================
+   ROBOT STATUS
+========================================= */
+
+.nexus-status {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  z-index: 10002;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 118px;
+  padding: 7px 12px;
+  border: 1px solid rgba(100, 255, 218, 0.24);
+  border-radius: 30px;
+  background: rgba(17, 34, 64, 0.9);
+  color: #e6f1ff;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  pointer-events: none;
+  box-shadow: 0 6px 20px rgba(10, 25, 47, 0.45);
+  transition: opacity 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+}
+
+.portfolio-new.light .nexus-status {
+  border-color: rgba(10, 25, 47, 0.2);
+  background: rgba(204, 214, 246, 0.92);
+  color: #0a192f;
+  box-shadow: 0 6px 20px rgba(10, 25, 47, 0.14);
+}
+
+.nexus-stage.nexus-playing .nexus-status {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.nexus-status-dot {
+  position: relative;
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #64ffda;
+  box-shadow: 0 0 9px rgba(100, 255, 218, 0.85);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-new.light .nexus-status-dot {
+  background: #112240;
+  box-shadow: 0 0 8px rgba(17, 34, 64, 0.45);
+}
+
+.nexus-status-dot.mood-sleeping {
+  background: #8892b0;
+  box-shadow: none;
+}
+
+.nexus-status-dot.mood-happy {
+  background: #64ffda;
+  box-shadow: 0 0 8px rgba(100, 255, 218, 0.55);
+}
+
+.nexus-status-dot.mood-playful {
+  background: #ccd6f6;
+  box-shadow: 0 0 8px rgba(204, 214, 246, 0.5);
+}
+
+.nexus-status-dot.mood-thinking {
+  background: #a8b2d1;
+  box-shadow: 0 0 8px rgba(168, 178, 209, 0.48);
+}
+
+.nexus-status-dot.mood-excited {
+  background: #64ffda;
+  box-shadow: 0 0 11px rgba(100, 255, 218, 0.7);
+}
+
+.nexus-status-dot.mood-dragging {
+  background: #233554;
+  box-shadow: 0 0 9px rgba(100, 255, 218, 0.45);
+}
+
+.nexus-status-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.nexus-name {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  line-height: 1.2;
+  color: #e6f1ff;
+}
+
+.portfolio-new.light .nexus-name {
+  color: #0a192f;
+}
+
+.nexus-mood {
+  font-size: 8px;
+  line-height: 1.5;
+  color: #a8b2d1;
+  transition: color 0.25s ease;
+}
+
+.portfolio-new.light .nexus-mood {
+  color: #233554;
+}
+
+.nexus-click-count {
+  margin-left: auto;
+  font-size: 9px;
+  font-weight: 700;
+  color: #64ffda;
+  font-variant-numeric: tabular-nums;
+}
+
+.portfolio-new.light .nexus-click-count {
+  color: #112240;
+}
+
+/* =========================================
+   INTERACTION HINT
+========================================= */
+
+.nexus-hint {
+  position: fixed;
+  left: 18px;
+  bottom: 62px;
+  z-index: 10002;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: max-content;
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  color: rgba(230, 241, 255, 0.82);
+  white-space: nowrap;
+  opacity: 0.85;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.portfolio-new.light .nexus-hint {
+  color: rgba(10, 25, 47, 0.82);
+}
+
+.nexus-hint-dot {
+  width: 4px;
+  height: 4px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #64ffda;
+  box-shadow: 0 0 6px rgba(100, 255, 218, 0.55);
+}
+
+.portfolio-new.light .nexus-hint-dot {
+  background: #112240;
+  box-shadow: 0 0 6px rgba(17, 34, 64, 0.4);
+}
+
+.nexus-stage.nexus-playing .nexus-hint {
+  display: none;
+}
+
+/* =========================================
+   GAME OVERLAY
+========================================= */
+
+.nexus-inline-game {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  overflow: hidden;
+  background: transparent;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+/* =========================================
+   GAME HUD
+========================================= */
+
+.nexus-game-hud {
+  position: fixed;
+  top: 16px;
+  right: 20px;
+  z-index: 10003;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 42px;
+  padding: 7px 12px;
+  border: 1px solid rgba(100, 255, 218, 0.22);
+  border-radius: 30px;
+  background: rgba(17, 34, 64, 0.94);
+  color: #e6f1ff;
+  box-shadow: 0 6px 25px rgba(10, 25, 47, 0.45);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  pointer-events: auto;
+  white-space: nowrap;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.portfolio-new.light .nexus-game-hud {
+  border-color: rgba(10, 25, 47, 0.2);
+  background: rgba(204, 214, 246, 0.95);
+  color: #0a192f;
+  box-shadow: 0 6px 25px rgba(10, 25, 47, 0.16);
+}
+
+.nexus-game-hud-brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: #e6f1ff;
+}
+
+.portfolio-new.light .nexus-game-hud-brand {
+  color: #0a192f;
+}
+
+.nexus-game-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #64ffda;
+  box-shadow: 0 0 9px rgba(100, 255, 218, 0.65);
+  animation: nexusLivePulse 1.8s ease-in-out infinite;
+}
+
+.portfolio-new.light .nexus-game-live-dot {
+  background: #112240;
+  box-shadow: 0 0 9px rgba(17, 34, 64, 0.45);
+}
+
+.nexus-game-score {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ccd6f6;
+}
+
+.portfolio-new.light .nexus-game-score {
+  color: #233554;
+}
+
+.nexus-game-score strong {
+  font-size: 14px;
+  color: #64ffda;
+  font-variant-numeric: tabular-nums;
+}
+
+.portfolio-new.light .nexus-game-score strong {
+  color: #0a192f;
+}
+
+.nexus-game-exit {
+  padding: 6px 10px;
+  border: 1px solid rgba(230, 241, 255, 0.22);
+  border-radius: 20px;
+  background: rgba(35, 53, 84, 0.65);
+  color: #e6f1ff;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.portfolio-new.light .nexus-game-exit {
+  border-color: rgba(10, 25, 47, 0.25);
+  background: rgba(168, 178, 209, 0.65);
+  color: #0a192f;
+}
+
+.nexus-game-exit:hover {
+  background: rgba(100, 255, 218, 0.16);
+  border-color: rgba(100, 255, 218, 0.45);
+}
+
+.portfolio-new.light .nexus-game-exit:hover {
+  background: #0a192f;
+  color: #e6f1ff;
+  border-color: #0a192f;
+}
+
+.nexus-game-exit:active {
+  transform: scale(0.96);
+}
+
+/* =========================================
+   WEBSITE PLATFORM GUIDES
+========================================= */
+
+.nexus-platform-guides {
+  position: fixed;
+  inset: 0;
+  z-index: 9997;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.nexus-platform-guide {
+  position: absolute;
+  height: 3px;
+  min-width: 40px;
+  border-radius: 10px;
+  background: rgba(100, 255, 218, 0.36);
+  box-shadow: 0 0 10px rgba(100, 255, 218, 0.24);
+  opacity: 0.75;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.portfolio-new.light .nexus-platform-guide {
+  background: rgba(17, 34, 64, 0.32);
+  box-shadow: 0 0 10px rgba(17, 34, 64, 0.18);
+}
+
+/* =========================================
+   REMOVE OLD HTML PLAYER
+========================================= */
+
+.nexus-game-player,
+.nexus-player-aura,
+.nexus-player-head,
+.nexus-player-body,
+.nexus-player-leg {
+  display: none !important;
+}
+
+/* =========================================
+   MOBILE GAME CONTROLS
+========================================= */
+
+.nexus-game-mobile-controls {
+  position: fixed;
+  left: 50%;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 10004;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  transform: translateX(-50%);
+  pointer-events: auto;
+}
+
+.nexus-game-mobile-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  padding: 0;
+  border: 1px solid rgba(100, 255, 218, 0.24);
+  border-radius: 50%;
+  background: rgba(17, 34, 64, 0.94);
+  color: #e6f1ff;
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: background 0.18s ease, transform 0.16s ease, border-color 0.18s ease;
+}
+
+.portfolio-new.light .nexus-game-mobile-controls button {
+  border-color: rgba(10, 25, 47, 0.22);
+  background: rgba(204, 214, 246, 0.95);
+  color: #0a192f;
+}
+
+.nexus-game-mobile-controls button:active {
+  transform: scale(0.93);
+  background: rgba(100, 255, 218, 0.22);
+  border-color: rgba(100, 255, 218, 0.45);
+}
+
+.nexus-game-mobile-controls button.jump {
+  width: 65px;
+  border-radius: 24px;
+  background: rgba(100, 255, 218, 0.18);
+  color: #64ffda;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.portfolio-new.light .nexus-game-mobile-controls button.jump {
+  background: #0a192f;
+  color: #e6f1ff;
+}
+
+/* =========================================
+   GAME INSTRUCTIONS
+========================================= */
+
+.nexus-game-instructions {
+  position: fixed;
+  left: 50%;
+  bottom: 85px;
+  z-index: 10003;
+  transform: translateX(-50%);
+  padding: 7px 12px;
+  border: 1px solid rgba(100, 255, 218, 0.18);
+  border-radius: 20px;
+  background: rgba(17, 34, 64, 0.88);
+  color: rgba(230, 241, 255, 0.8);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  line-height: 1.7;
+  white-space: nowrap;
+  pointer-events: none;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.portfolio-new.light .nexus-game-instructions {
+  border-color: rgba(10, 25, 47, 0.18);
+  background: rgba(204, 214, 246, 0.92);
+  color: #0a192f;
+}
+
+/* =========================================
+   RTL - ARABIC LANGUAGE SUPPORT
+========================================= */
+
+.nexus-stage[dir="rtl"],
+.nexus-stage [dir="rtl"],
+.nexus-inline-game[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+.nexus-status[dir="rtl"] {
+  left: auto;
+  right: 18px;
+  flex-direction: row;
+  text-align: right;
+}
+
+.nexus-status[dir="rtl"] .nexus-status-info {
+  align-items: flex-start;
+  text-align: right;
+}
+
+.nexus-status[dir="rtl"] .nexus-click-count {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.nexus-hint[dir="rtl"] {
+  left: auto;
+  right: 18px;
+  flex-direction: row;
+  text-align: right;
+  letter-spacing: 0;
+}
+
+.nexus-inline-game[dir="rtl"] .nexus-game-hud {
+  right: auto;
+  left: 20px;
+  direction: rtl;
+  flex-direction: row;
+}
+
+.nexus-inline-game[dir="rtl"] .nexus-game-hud-brand,
+.nexus-inline-game[dir="rtl"] .nexus-game-score {
+  direction: rtl;
+  letter-spacing: 0;
+}
+
+.nexus-inline-game[dir="rtl"] .nexus-game-exit {
+  letter-spacing: 0;
+}
+
+.nexus-inline-game[dir="rtl"] .nexus-game-instructions {
+  direction: rtl;
+  letter-spacing: 0;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.nexus-inline-game[dir="rtl"] .nexus-game-mobile-controls {
+  direction: ltr;
+}
+
+.nexus-inline-game[dir="rtl"] .nexus-game-mobile-controls button.jump {
+  letter-spacing: 0;
+}
+
+.nexus-inline-game[dir="rtl"] .nexus-game-mobile-controls button {
+  direction: ltr;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes nexusLivePulse {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 9px rgba(100, 255, 218, 0.7);
+  }
+
+  50% {
+    opacity: 0.45;
+    box-shadow: 0 0 3px rgba(100, 255, 218, 0.25);
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .nexus-status {
+    left: 12px;
+    bottom: 14px;
+  }
+
+  .nexus-hint {
+    left: 12px;
+    bottom: 58px;
+  }
+
+  .nexus-status[dir="rtl"] {
+    left: auto;
+    right: 12px;
+  }
+
+  .nexus-hint[dir="rtl"] {
+    left: auto;
+    right: 12px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .nexus-game-hud {
+    top: max(10px, env(safe-area-inset-top));
+    right: 12px;
+    gap: 10px;
+    min-height: 38px;
+    padding: 6px 9px;
+  }
+
+  .nexus-game-hud-brand {
+    font-size: 8px;
+    letter-spacing: 0.8px;
+  }
+
+  .nexus-game-instructions {
+    display: none;
+  }
+
+  .nexus-game-mobile-controls {
+    bottom: max(14px, env(safe-area-inset-bottom));
+  }
+
+  .nexus-stage.nexus-playing .nexus-status {
+    display: none;
+  }
+
+  .nexus-inline-game[dir="rtl"] .nexus-game-hud {
+    right: auto;
+    left: 12px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .nexus-status {
+    left: 8px;
+    bottom: 10px;
+    transform: scale(0.9);
+    transform-origin: bottom left;
+  }
+
+  .nexus-hint {
+    left: 8px;
+    bottom: 52px;
+    font-size: 7px;
+  }
+
+  .nexus-game-hud {
+    gap: 8px;
+    padding: 6px 8px;
+  }
+
+  .nexus-game-hud-brand {
+    font-size: 7px;
+  }
+
+  .nexus-game-score {
+    font-size: 7px;
+  }
+
+  .nexus-game-score strong {
+    font-size: 12px;
+  }
+
+  .nexus-game-exit {
+    padding: 5px 8px;
+    font-size: 7px;
+  }
+
+  .nexus-game-mobile-controls {
+    gap: 7px;
+  }
+
+  .nexus-game-mobile-controls button {
+    width: 40px;
+    height: 40px;
+  }
+
+  .nexus-game-mobile-controls button.jump {
+    width: 59px;
+  }
+
+  .nexus-status[dir="rtl"] {
+    left: auto;
+    right: 8px;
+    transform-origin: bottom right;
+  }
+
+  .nexus-hint[dir="rtl"] {
+    left: auto;
+    right: 8px;
+  }
+
+  .nexus-inline-game[dir="rtl"] .nexus-game-hud {
+    right: auto;
+    left: 8px;
+  }
+}
+
+@media (max-width: 380px) {
+  .nexus-game-hud-brand {
+    letter-spacing: 0.4px;
+  }
+
+  .nexus-game-mobile-controls button {
+    width: 36px;
+    height: 36px;
+  }
+
+  .nexus-game-mobile-controls button.jump {
+    width: 54px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.nexus-game-exit:focus-visible,
+.nexus-game-mobile-controls button:focus-visible {
+  outline: 2px solid #64ffda;
+  outline-offset: 3px;
+}
+
+.portfolio-new.light .nexus-game-exit:focus-visible,
+.portfolio-new.light .nexus-game-mobile-controls button:focus-visible {
+  outline-color: #112240;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nexus-game-live-dot {
+    animation: none !important;
+  }
+
+  .nexus-game-exit,
+  .nexus-game-mobile-controls button,
+  .nexus-hint,
+  .nexus-stage,
+  .nexus-status {
+    transition: none !important;
+  }
+}

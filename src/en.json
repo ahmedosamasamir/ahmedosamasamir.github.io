@@ -1,0 +1,144 @@
+{
+  "header": {
+    "arabic": "Arabic",
+    "english": "English",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode"
+  },
+  "body": {
+    "heroTitle": "Hello, I'm Ahmed Osama Samir Elsayed",
+    "jobTitle": "Full Stack Web Developer",
+    "heroDescription": "I build end-to-end web applications with modern user interfaces, reliable backend services, and well-structured databases — with a focus on performance and user experience.",
+    "contactMe": "Contact Me",
+    "downloadCV": "Download CV",
+    "aboutMeTitle": "About Me",
+    "aboutMeSubtitle": "Full Stack Web Developer",
+    "aboutMeDescription": "I am a Full Stack Web Developer focused on designing and building complete web applications, from modern, responsive user interfaces to backend services, APIs, and database integration.\n\nI work with technologies such as HTML5, CSS3, JavaScript, React, Redux, and Tailwind CSS on the frontend, alongside Node.js, Express, .NET, SQL databases, and MongoDB on the backend, depending on each project's needs.\n\nI care about clean, maintainable code and applications that deliver solid performance, intuitive experiences, and room to scale, while following SEO best practices.\n\nI also have foundational knowledge of computer systems and networking, studied CCNA fundamentals, and completed Cisco Networking Academy's Networking Basics course. This technical background complements my primary focus on software and web development.",
+    "educationTitle": "Education",
+    "educationDescription": "Obour Higher Institute for Management, Computers and Information Systems\nB.Sc. in Computer Science\nExpected Graduation: 2026",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "technologies": "Technologies",
+    "projectoneDescription": "All Techno is a web platform showcasing modern tech products—from computers and smartphones to accessories and smart devices—designed for a fast, straightforward shopping experience with quality products and featured offers.",
+    "projecttwoDescription": "GoMarket is an online marketplace for buying and selling everyday essentials across electronics, fashion, home goods, and more, featuring a clean interface, competitive pricing, secure checkout, and doorstep delivery.",
+    "projectTwo": "E-Commerce Platform (GoMarket)",
+    "projectthreeDescription": "Personal Medical Record is a digital platform for storing and organizing personal health records—including reports, lab tests, medications, and appointments—so patients and healthcare providers can access key information securely whenever needed.",
+    "projectThree": "Personal Medical Record",
+    "certificate": "Certificates & Scholarships",
+    "certifications": "Certifications",
+    "certificationstitle": "Digital Egypt Pioneers Initiative (DEPI)",
+    "certificationstrack": "React Frontend and Full Stack .NET tracks",
+    "certificationsdescription": "Developed skills in HTML, CSS, JavaScript, and React, alongside practical training in .NET web development and building an application that brings frontend and backend components together.",
+    "servicesTitle": "Services",
+    "achievementsTitle": "Achievements",
+    "contactTitle": "Get in Touch",
+    "sendMessage": "Send Message",
+    "technicalExpertise": "Technical Expertise",
+    "frontendDevelopment": "Frontend Development",
+    "backendDevelopment": "Backend Development",
+    "toolsTechnologies": "Tools & Technologies",
+    "showcaseProjects": "Selected projects and personal builds",
+    "professionalCertifications": "Certifications and continuous learning milestones",
+    "letsWorkTogether": "Let's Work Together",
+    "opportunitiesChallenges": "I'm always open to new opportunities, collaborations, and technical challenges. Feel free to reach out if you have a project in mind or just want to connect.",
+    "yourName": "Your Name",
+    "yourEmail": "Your Email",
+    "subject": "Subject",
+    "yourMessage": "Your Message",
+    "allProjects": "All Projects",
+    "frontend": "Frontend",
+    "fullStack": "Full Stack",
+    "liveDemo": "Live Demo",
+    "sourceCode": "Source Code",
+    "featured": "Featured",
+    "category": "Category",
+    "letsDiscussProject": "Have a web idea or project in mind? Let's turn it into a complete application.",
+    "passionateDeveloper": "Full Stack Web Developer",
+    "specializingTechnologies": "I build end-to-end web applications using React and modern frontend technologies, combined with backend services, REST APIs, and database integration using Node.js, .NET, and related tools.",
+    "frontendExpertise": "Frontend Development",
+    "frontendTechnologies": "React, JavaScript, TypeScript, Tailwind CSS, and Responsive UI Design",
+    "backendExpertise": "Backend Development",
+    "backendTechnologies": "Node.js, Express, .NET, REST APIs, and Application Logic",
+    "databaseDeployment": "Databases, Integration & Deployment",
+    "databaseTechnologies": "MongoDB, SQL Server, Git, Docker, and CI/CD Fundamentals"
+  },
+  "certificates": [
+    {
+      "title": "Completion Certificate – Digital Egypt Pioneers Initiative (DEPI)",
+      "name": "Ahmed Osama Samir Elsayed",
+      "field": "Track: Software Development – React Frontend Web Developer",
+      "duration": "April – October 2024",
+      "issued_by": "Ministry of Communications and Information Technology – Egypt",
+      "description": "Completed the software development training track specializing in React frontend development, demonstrating practical skills in building responsive, interactive web applications with HTML, CSS, JavaScript, and React, and delivering a graduation project combining React and Node.js.",
+      "skills": [
+        "React",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Node.js",
+        "Frontend Development"
+      ]
+    },
+    {
+      "title": "Graduation Certificate – Digital Egypt Pioneers Initiative (DEPI)",
+      "name": "Ahmed Osama Samir Elsayed",
+      "duration": "April – October 2024",
+      "issued_by": "Ministry of Communications and Information Technology – Egypt",
+      "description": "Completed the academic and practical requirements of the Digital Egypt Pioneers Initiative, building a solid foundation in software engineering principles and hands-on project development.",
+      "skills": [
+        "Software Engineering",
+        "Project-Based Learning",
+        "Problem Solving"
+      ]
+    },
+    {
+      "title": "Completion Certificate – Business English Track (Phase One)",
+      "name": "Ahmed Osama Samir Elsayed",
+      "duration": "April – October 2024",
+      "issued_by": "Ministry of Communications and Information Technology – in collaboration with OTO Courses",
+      "description": "Completed Phase One of the Business English track, strengthening professional communication, workplace terminology, and English interview readiness for tech roles.",
+      "skills": [
+        "Business English",
+        "Professional Communication",
+        "Technical Vocabulary"
+      ]
+    },
+    {
+      "title": "Course Completion Certificate – Cisco Networking Academy",
+      "name": "Ahmed Osama Samir Elsayed",
+      "field": "Networking Basics",
+      "duration": "November 2023",
+      "issued_by": "Cisco Networking Academy",
+      "description": "Completed the Networking Basics course and earned a student-level certificate, demonstrating foundational knowledge in computer networking concepts and troubleshooting.",
+      "skills": [
+        "Network Fundamentals",
+        "Ethernet Communications",
+        "IP Addressing",
+        "IPv4 & IPv6",
+        "Router Configuration",
+        "Network Troubleshooting",
+        "Wireless Networks"
+      ]
+    }
+  ],
+  "skillsTooltips": {
+    "html": "HTML structures web content—such as headings, paragraphs, images, and links—forming the core skeleton of every web page.",
+    "css": "CSS controls visual presentation across web pages, including colors, typography, spacing, and responsive layouts.",
+    "js": "JavaScript adds dynamic behavior and interactivity to web pages, from menus and buttons to client-side form validation.",
+    "react": "React is a JavaScript library developed by Meta for building fast, interactive user interfaces from reusable components.",
+    "tailwind": "Tailwind CSS is a utility-first CSS framework for building custom, responsive interfaces quickly and consistently.",
+    "redux": "Redux is a state management library for JavaScript applications that helps keep application state predictable and easy to share across components.",
+    "node": "Node.js is a JavaScript runtime environment used to build server-side applications, APIs, and backend workflows.",
+    "git": "Git is a distributed version control system for tracking code changes and collaborating smoothly across teams.",
+    "github": "GitHub is a cloud platform for hosting Git repositories, collaborating on code, sharing projects, and tracking issues and pull requests.",
+    "docker": "Docker packages applications and their dependencies into isolated containers so they run consistently across environments.",
+    "express": "Express.js is a lightweight, flexible Node.js framework for building web applications and RESTful APIs.",
+    "mongodb": "MongoDB is a document-oriented NoSQL database well suited for flexible, scalable modern applications."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "whatsapp": "WhatsApp",
+    "linkedin": "LinkedIn"
+  }
+}

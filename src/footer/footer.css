@@ -1,0 +1,427 @@
+:root {
+  /* BRAND COLORS */
+  --footer-primary: #112240;
+  --footer-primary-dark: #0a192f;
+  --footer-primary-light: #64ffda;
+
+  --footer-accent: #ccd6f6;
+  --footer-success: #64ffda;
+
+  /* DARK THEME */
+  --footer-dark-bg: #0a192f;
+  --footer-dark-surface: #112240;
+  --footer-dark-border: rgba(168, 178, 209, 0.16);
+  --footer-dark-text: #e6f1ff;
+
+  /* LIGHT THEME */
+  --footer-light-bg: #e6f1ff;
+  --footer-light-surface: #ccd6f6;
+  --footer-light-border: rgba(10, 25, 47, 0.14);
+  --footer-light-text: #0a192f;
+
+  /* SHARED */
+  --footer-muted: #8892b0;
+  --footer-transition: 0.3s ease;
+
+  --footer-font: "NTR", "Cairo", "Segoe UI", sans-serif;
+}
+
+/* ================= FOOTER BASE ================= */
+
+.footer {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 34px 7%;
+  overflow: hidden;
+
+  font-family: var(--footer-font);
+
+  transition:
+    background-color var(--footer-transition),
+    color var(--footer-transition),
+    border-color var(--footer-transition);
+
+  border-top: 1px solid transparent;
+}
+
+/* ================= DARK MODE ================= */
+
+.footer.dark {
+  color: var(--footer-dark-text);
+  background: var(--footer-dark-bg);
+  border-top-color: var(--footer-dark-border);
+}
+
+/* ================= LIGHT MODE ================= */
+
+.footer.light {
+  color: var(--footer-light-text);
+  background: var(--footer-light-bg);
+  border-top-color: var(--footer-light-border);
+}
+
+.footer.light .copyright p {
+  color: #233554;
+}
+
+/* ================= MAIN LAYOUT ================= */
+
+.footer-content {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+
+  gap: 28px 40px;
+}
+
+/* ================= SECTIONS ================= */
+
+.footer-section {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  min-width: 0;
+}
+
+/* ================= CONTACT LINKS ================= */
+
+.contact-section {
+  justify-content: flex-start;
+}
+
+.contact-link {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 11px 16px;
+  border-radius: 12px;
+
+  color: var(--footer-primary-light);
+  background: rgba(100, 255, 218, 0.08);
+
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+
+  border: 1px solid rgba(100, 255, 218, 0.24);
+
+  transition:
+    transform var(--footer-transition),
+    background var(--footer-transition),
+    color var(--footer-transition),
+    border-color var(--footer-transition);
+}
+
+.contact-link .icon {
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.contact-link:hover {
+  transform: translateY(-2px);
+  color: var(--footer-primary-dark);
+  background: var(--footer-primary-light);
+  border-color: var(--footer-primary-light);
+}
+
+.contact-link:focus-visible,
+.social-section a:focus-visible {
+  outline: 2px solid var(--footer-primary-light);
+  outline-offset: 4px;
+}
+
+.footer.light .contact-link:focus-visible,
+.footer.light .social-section a:focus-visible {
+  outline: 2px solid var(--footer-primary-dark);
+  outline-offset: 4px;
+}
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp-link {
+  color: var(--footer-primary-light);
+  background: rgba(100, 255, 218, 0.08);
+  border-color: rgba(100, 255, 218, 0.24);
+}
+
+.whatsapp-link:hover {
+  color: var(--footer-primary-dark);
+  background: var(--footer-primary-light);
+  border-color: var(--footer-primary-light);
+}
+
+/* ================= LINKEDIN ================= */
+
+.linkedin-link {
+  color: #ccd6f6;
+  background: rgba(17, 34, 64, 0.85);
+  border-color: rgba(168, 178, 209, 0.25);
+}
+
+.linkedin-link:hover {
+  color: var(--footer-primary-dark);
+  background: var(--footer-primary-light);
+  border-color: var(--footer-primary-light);
+}
+
+/* ================= EMAIL ================= */
+
+.email-link {
+  color: var(--footer-primary-light);
+}
+
+/* ================= LIGHT CONTACT LINKS ================= */
+
+.footer.light .contact-link {
+  color: var(--footer-primary-dark);
+  background: rgba(17, 34, 64, 0.08);
+  border-color: rgba(17, 34, 64, 0.2);
+}
+
+.footer.light .contact-link:hover {
+  color: var(--footer-dark-text);
+  background: var(--footer-primary);
+  border-color: var(--footer-primary);
+}
+
+.footer.light .whatsapp-link {
+  color: var(--footer-primary-dark);
+  background: rgba(17, 34, 64, 0.08);
+  border-color: rgba(17, 34, 64, 0.2);
+}
+
+.footer.light .whatsapp-link:hover {
+  color: var(--footer-dark-text);
+  background: var(--footer-primary);
+  border-color: var(--footer-primary);
+}
+
+.footer.light .linkedin-link {
+  color: var(--footer-primary);
+  background: rgba(204, 214, 246, 0.75);
+  border-color: rgba(17, 34, 64, 0.2);
+}
+
+.footer.light .linkedin-link:hover {
+  color: var(--footer-dark-text);
+  background: var(--footer-primary);
+  border-color: var(--footer-primary);
+}
+
+/* ================= SOCIAL MEDIA ================= */
+
+.social-section {
+  justify-content: flex-end;
+  gap: 11px;
+}
+
+.social-section a {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 43px;
+  height: 43px;
+
+  border-radius: 13px;
+
+  color: var(--footer-primary-light);
+  background: var(--footer-dark-surface);
+  border: 1px solid var(--footer-dark-border);
+
+  font-size: 1.15rem;
+  text-decoration: none;
+
+  transition:
+    transform var(--footer-transition),
+    color var(--footer-transition),
+    background var(--footer-transition),
+    border-color var(--footer-transition);
+}
+
+.social-section a:hover {
+  color: var(--footer-dark-bg);
+  background: var(--footer-primary-light);
+  border-color: var(--footer-primary-light);
+  transform: translateY(-3px);
+}
+
+/* ================= DARK SOCIAL LINKS ================= */
+
+.footer.dark .social-section a {
+  color: #ccd6f6;
+  background: var(--footer-dark-surface);
+  border-color: var(--footer-dark-border);
+}
+
+.footer.dark .social-section a:hover {
+  color: var(--footer-dark-bg);
+  background: var(--footer-primary-light);
+  border-color: var(--footer-primary-light);
+}
+
+/* ================= LIGHT SOCIAL LINKS ================= */
+
+.footer.light .social-section a {
+  color: var(--footer-primary-dark);
+  background: var(--footer-light-surface);
+  border-color: var(--footer-light-border);
+}
+
+.footer.light .social-section a:hover {
+  color: var(--footer-dark-text);
+  background: var(--footer-primary);
+  border-color: var(--footer-primary);
+}
+
+/* ================= COPYRIGHT ================= */
+
+.copyright {
+  grid-column: 1 / -1;
+
+  justify-content: center;
+  text-align: center;
+
+  padding-top: 20px;
+  border-top: 1px solid var(--footer-dark-border);
+}
+
+.footer.light .copyright {
+  border-top-color: var(--footer-light-border);
+}
+
+.copyright p {
+  margin: 0;
+  color: var(--footer-muted);
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+/* ================= RTL SUPPORT ================= */
+
+.footer[dir="rtl"] .contact-section {
+  justify-content: flex-start;
+}
+
+.footer[dir="rtl"] .social-section {
+  justify-content: flex-end;
+}
+
+.footer[dir="rtl"] .contact-link {
+  direction: rtl;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+  .footer {
+    padding: 30px 5%;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 24px;
+  }
+
+  .contact-section,
+  .social-section {
+    justify-content: center;
+  }
+
+  .copyright {
+    width: 100%;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 26px 18px;
+  }
+
+  .footer-content {
+    gap: 22px;
+  }
+
+  .footer-section {
+    width: 100%;
+  }
+
+  .contact-section {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .contact-link {
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    padding: 12px 14px;
+    font-size: 0.92rem;
+  }
+
+  .social-section {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    justify-items: center;
+    gap: 8px;
+  }
+
+  .social-section a {
+    width: 39px;
+    height: 39px;
+    font-size: 1.05rem;
+    border-radius: 11px;
+  }
+
+  .copyright {
+    padding-top: 17px;
+  }
+
+  .copyright p {
+    font-size: 0.8rem;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 380px) {
+  .social-section {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .social-section a {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .footer *,
+  .footer *::before,
+  .footer *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}

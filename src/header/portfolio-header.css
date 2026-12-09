@@ -1,0 +1,607 @@
+/* =========================================
+   CodeLightEG - Portfolio Header
+========================================= */
+
+.portfolio-header {
+  position: fixed !important;
+  top: 12px !important;
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+  z-index: 1000;
+
+  width: min(1040px, 90%) !important;
+  height: auto !important;
+  min-height: 54px !important;
+
+  padding: 6px 14px !important;
+
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  box-sizing: border-box;
+  border-radius: 999px !important;
+
+  font-family: "NTR", sans-serif !important;
+  font-weight: 400;
+
+  background: rgba(17, 34, 64, 0.78) !important;
+  color: #e6f1ff;
+  border: 1px solid rgba(100, 255, 218, 0.22) !important;
+  border-bottom: 1px solid rgba(100, 255, 218, 0.22) !important;
+
+  backdrop-filter: blur(18px) saturate(175%);
+  -webkit-backdrop-filter: blur(18px) saturate(175%);
+
+  box-shadow: 0 10px 28px rgba(10, 25, 47, 0.45);
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.25s ease;
+}
+
+.portfolio-header.hide-header {
+  transform: translate(-50%, calc(-100% - 20px)) !important;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* =========================================
+   Brand
+========================================= */
+
+.portfolio-header .brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  min-width: auto;
+  flex-shrink: 0;
+
+  color: inherit;
+  text-decoration: none;
+
+  transition: transform 0.25s ease;
+}
+
+.portfolio-header .brand-lockup:hover {
+  transform: translateY(-1px);
+}
+
+.portfolio-header .brand-lockup img {
+  width: 34px !important;
+  height: 34px !important;
+
+  object-fit: cover;
+  border-radius: 50%;
+
+  background: #112240;
+  padding: 2px;
+
+  border: 1.5px solid #64ffda;
+  box-shadow: 0 0 14px rgba(100, 255, 218, 0.25);
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.portfolio-header .brand-lockup:hover img {
+  transform: scale(1.05) !important;
+  border-color: #ccd6f6;
+  box-shadow: 0 0 18px rgba(100, 255, 218, 0.35);
+}
+
+.portfolio-header .brand-name {
+  font-family: "NTR", sans-serif;
+  font-weight: 400;
+  font-size: 1.12rem;
+
+  color: #e6f1ff;
+  white-space: nowrap;
+  letter-spacing: 0.15px;
+}
+
+.portfolio-header .brand-name span {
+  color: #64ffda;
+}
+
+/* =========================================
+   Navigation
+========================================= */
+
+.portfolio-header .top-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: 1;
+  min-width: 0;
+
+  gap: 2px;
+}
+
+.portfolio-header .top-navigation a {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 5px 10px;
+
+  color: #e6f1ff;
+  text-decoration: none;
+  border-radius: 999px;
+
+  font-family: "NTR", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+
+  white-space: nowrap;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.portfolio-header .top-navigation a:hover,
+.portfolio-header .top-navigation a:focus-visible {
+  color: #64ffda;
+  background: rgba(100, 255, 218, 0.12);
+}
+
+.portfolio-header .top-navigation a::after {
+  content: "";
+
+  position: absolute;
+  left: 50%;
+  bottom: 2px;
+
+  width: 0;
+  height: 1.5px;
+
+  border-radius: 999px;
+  background: #64ffda;
+
+  transform: translateX(-50%);
+  transition: width 0.2s ease;
+}
+
+.portfolio-header .top-navigation a:hover::after,
+.portfolio-header .top-navigation a:focus-visible::after {
+  width: 50%;
+}
+
+/* =========================================
+   Header Controls
+========================================= */
+
+.portfolio-header .header-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  flex-shrink: 0;
+  gap: 6px;
+}
+
+.portfolio-header .icon-control,
+.portfolio-header .language-control,
+.portfolio-header .mobile-menu-control {
+  min-height: 32px;
+  height: 32px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  padding: 0 11px;
+
+  color: #ccd6f6;
+  background: rgba(35, 53, 84, 0.65);
+
+  border: 1px solid rgba(100, 255, 218, 0.22);
+  border-radius: 999px;
+
+  font-family: "NTR", sans-serif;
+  font-size: 0.84rem;
+  font-weight: 400;
+
+  cursor: pointer;
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.portfolio-header .icon-control:hover,
+.portfolio-header .language-control:hover,
+.portfolio-header .mobile-menu-control:hover {
+  color: #e6f1ff;
+  background: rgba(100, 255, 218, 0.16);
+  border-color: #64ffda;
+
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(10, 25, 47, 0.35);
+}
+
+/* Theme Control */
+
+.portfolio-header .icon-control {
+  min-width: 46px;
+  padding: 0 10px;
+}
+
+.portfolio-header .icon-control svg {
+  width: 14px;
+  height: 14px;
+  font-size: 0.85rem;
+  opacity: 0.6;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    color 0.2s ease;
+}
+
+.portfolio-header .icon-control svg.chosen {
+  opacity: 1;
+  color: #64ffda;
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 5px rgba(100, 255, 218, 0.4));
+}
+
+/* Language Control */
+
+.portfolio-header .language-control {
+  white-space: nowrap;
+}
+
+.portfolio-header .language-control svg {
+  color: #64ffda;
+  font-size: 0.8rem;
+}
+
+/* Mobile Menu Control */
+
+.portfolio-header .mobile-menu-control {
+  display: none;
+  width: 32px;
+  min-width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+
+  font-size: 0.88rem;
+}
+
+/* =========================================
+   Light Mode
+========================================= */
+
+.portfolio-header.light {
+  background: rgba(230, 241, 255, 0.82) !important;
+  color: #0a192f;
+  border-color: rgba(10, 25, 47, 0.18) !important;
+  border-bottom-color: rgba(10, 25, 47, 0.18) !important;
+
+  box-shadow: 0 8px 24px rgba(10, 25, 47, 0.14);
+}
+
+.portfolio-header.light .brand-lockup img {
+  background: #ccd6f6;
+  border-color: #112240;
+  box-shadow: 0 0 12px rgba(17, 34, 64, 0.2);
+}
+
+.portfolio-header.light .brand-name {
+  color: #0a192f;
+}
+
+.portfolio-header.light .brand-name span {
+  color: #112240;
+}
+
+.portfolio-header.light .top-navigation a {
+  color: #0a192f;
+}
+
+.portfolio-header.light .top-navigation a:hover,
+.portfolio-header.light .top-navigation a:focus-visible {
+  color: #112240;
+  background: rgba(168, 178, 209, 0.4);
+}
+
+.portfolio-header.light .top-navigation a::after {
+  background: #112240;
+}
+
+.portfolio-header.light .icon-control,
+.portfolio-header.light .language-control,
+.portfolio-header.light .mobile-menu-control {
+  background: rgba(204, 214, 246, 0.75);
+  color: #0a192f;
+  border-color: rgba(17, 34, 64, 0.2);
+}
+
+.portfolio-header.light .icon-control:hover,
+.portfolio-header.light .language-control:hover,
+.portfolio-header.light .mobile-menu-control:hover {
+  background: rgba(168, 178, 209, 0.6);
+  color: #0a192f;
+  border-color: #112240;
+}
+
+.portfolio-header.light .icon-control svg.chosen {
+  color: #112240;
+  filter: none;
+}
+
+.portfolio-header.light .language-control svg {
+  color: #112240;
+}
+
+/* =========================================
+   RTL
+========================================= */
+
+.portfolio-header[dir="rtl"] {
+  font-family: "NTR", sans-serif !important;
+}
+
+.portfolio-header[dir="rtl"] .brand-name {
+  letter-spacing: 0;
+}
+
+.portfolio-header[dir="rtl"] .top-navigation {
+  direction: rtl;
+}
+
+.portfolio-header[dir="rtl"] .header-controls {
+  direction: rtl;
+}
+
+/* =========================================
+   Tablet
+========================================= */
+
+@media (max-width: 1100px) {
+  .portfolio-header {
+    width: 92% !important;
+    padding: 6px 12px !important;
+    gap: 10px;
+  }
+
+  .portfolio-header .brand-name {
+    font-size: 1.02rem;
+  }
+
+  .portfolio-header .top-navigation {
+    gap: 1px;
+  }
+
+  .portfolio-header .top-navigation a {
+    padding: 5px 8px;
+    font-size: 0.85rem;
+  }
+
+  .portfolio-header .header-controls {
+    gap: 5px;
+  }
+}
+
+/* =========================================
+   Mobile
+========================================= */
+
+@media (max-width: 850px) {
+  .portfolio-header {
+    top: 10px !important;
+    width: 92% !important;
+    min-height: 50px !important;
+
+    padding: 5px 10px !important;
+    gap: 8px;
+  }
+
+  .portfolio-header .brand-lockup img {
+    width: 30px !important;
+    height: 30px !important;
+  }
+
+  .portfolio-header .brand-name {
+    font-size: 0.96rem;
+  }
+
+  .portfolio-header .mobile-menu-control {
+    display: inline-flex;
+  }
+
+  .portfolio-header .top-navigation {
+    position: absolute;
+
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+
+    gap: 4px;
+    padding: 10px;
+
+    background: rgba(17, 34, 64, 0.94);
+    border: 1px solid rgba(100, 255, 218, 0.24);
+    border-radius: 22px;
+
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+
+    box-shadow: 0 14px 32px rgba(10, 25, 47, 0.5);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(-8px);
+
+    transition:
+      opacity 0.25s ease,
+      visibility 0.25s ease,
+      transform 0.25s ease;
+
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
+  }
+
+  .portfolio-header .top-navigation.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .portfolio-header .top-navigation a {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 100%;
+    min-height: 36px;
+
+    padding: 7px 12px;
+
+    color: #e6f1ff;
+    font-size: 0.88rem;
+    border-radius: 14px;
+  }
+
+  .portfolio-header .top-navigation a:hover {
+    color: #64ffda;
+    background: rgba(100, 255, 218, 0.14);
+  }
+
+  .portfolio-header .top-navigation a::after {
+    display: none;
+  }
+
+  .portfolio-header .header-controls {
+    gap: 5px;
+  }
+
+  .portfolio-header.light .top-navigation {
+    background: rgba(230, 241, 255, 0.95);
+    border-color: rgba(10, 25, 47, 0.18);
+  }
+
+  .portfolio-header.light .top-navigation a {
+    color: #0a192f;
+  }
+
+  .portfolio-header.light .top-navigation a:hover {
+    color: #112240;
+    background: rgba(168, 178, 209, 0.45);
+  }
+}
+
+/* =========================================
+   Small Mobile
+========================================= */
+
+@media (max-width: 480px) {
+  .portfolio-header {
+    width: 94% !important;
+    min-height: 48px !important;
+    padding: 5px 8px !important;
+    gap: 6px;
+  }
+
+  .portfolio-header .brand-lockup {
+    gap: 6px;
+  }
+
+  .portfolio-header .brand-lockup img {
+    width: 28px !important;
+    height: 28px !important;
+  }
+
+  .portfolio-header .brand-name {
+    font-size: 0.88rem;
+  }
+
+  .portfolio-header .header-controls {
+    gap: 4px;
+  }
+
+  .portfolio-header .icon-control {
+    min-width: 40px;
+    height: 28px;
+    min-height: 28px;
+    padding: 0 7px;
+    gap: 4px;
+  }
+
+  .portfolio-header .icon-control svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .portfolio-header .mobile-menu-control {
+    width: 28px;
+    min-width: 28px;
+    height: 28px;
+    min-height: 28px;
+    font-size: 0.8rem;
+  }
+
+  .portfolio-header .language-control {
+    height: 28px;
+    min-height: 28px;
+    padding: 0 8px;
+    gap: 4px;
+    font-size: 0.76rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .portfolio-header .brand-name {
+    display: none;
+  }
+}
+
+/* =========================================
+   Accessibility
+========================================= */
+
+.portfolio-header a:focus-visible,
+.portfolio-header button:focus-visible {
+  outline: 2px solid #64ffda;
+  outline-offset: 2px;
+}
+
+.portfolio-header.light a:focus-visible,
+.portfolio-header.light button:focus-visible {
+  outline: 2px solid #112240;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-header,
+  .portfolio-header * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

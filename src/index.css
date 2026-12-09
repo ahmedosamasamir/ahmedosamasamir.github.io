@@ -1,0 +1,2 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Cairo','Inter',sans-serif}button,a{font:inherit}button{cursor:pointer}img{max-width:100%}::selection{background:#38bdf8;color:#061323}

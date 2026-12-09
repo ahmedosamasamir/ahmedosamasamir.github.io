@@ -1,0 +1,270 @@
+/* =========================================
+   REFRESH OVERRIDES & CONFLICT PREVENTION
+========================================= */
+
+.portfolio-new {
+  direction: inherit;
+  text-align: start;
+  isolation: isolate;
+}
+
+.portfolio-new .hero-container,
+.portfolio-new .stats-container,
+.portfolio-new .about-layout,
+.portfolio-new .skills-grid-new,
+.portfolio-new .project-slider-new,
+.portfolio-new .timeline-new,
+.portfolio-new .certificate-grid-new,
+.portfolio-new .services-grid-new {
+  min-width: 0;
+}
+
+.portfolio-new .hero-content,
+.portfolio-new .about-content,
+.portfolio-new .contact-content-new {
+  min-width: 0;
+}
+
+.portfolio-new .hero-scene,
+.portfolio-new .about-3d-card,
+.portfolio-new .project-image-new,
+.portfolio-new .project-details-new,
+.portfolio-new .skill-card-new,
+.portfolio-new .certificate-card-new,
+.portfolio-new .service-card-new {
+  contain: layout paint;
+}
+
+.portfolio-new .hero-scene {
+  overflow: visible;
+}
+
+.portfolio-new .project-track-new {
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.portfolio-new .project-card-new,
+.portfolio-new .certificate-card-new,
+.portfolio-new .skill-card-new,
+.portfolio-new .service-card-new {
+  backface-visibility: hidden;
+}
+
+.portfolio-new .project-card-new img {
+  max-width: 100%;
+}
+
+.portfolio-new .project-links-new a,
+.portfolio-new .certificate-card-new a,
+.portfolio-new .contact-social-new a {
+  overflow-wrap: anywhere;
+}
+
+.portfolio-new button:focus-visible,
+.portfolio-new a:focus-visible,
+.portfolio-new input:focus-visible,
+.portfolio-new textarea:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 4px;
+}
+
+.portfolio-new button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.portfolio-new .section-heading-new,
+.portfolio-new .section-index,
+.portfolio-new .hero-eyebrow {
+  overflow-wrap: anywhere;
+}
+
+/* Arabic layout */
+
+.portfolio-new[dir="rtl"] {
+  text-align: right;
+}
+
+.portfolio-new[dir="rtl"] .hero-social-new,
+.portfolio-new[dir="rtl"] .hero-buttons,
+.portfolio-new[dir="rtl"] .filter-row-new,
+.portfolio-new[dir="rtl"] .skill-items-new,
+.portfolio-new[dir="rtl"] .project-stack-new {
+  direction: rtl;
+}
+
+.portfolio-new[dir="rtl"] .hero-code-card {
+  text-align: left;
+  direction: ltr;
+}
+
+.portfolio-new[dir="rtl"] .project-number {
+  left: auto;
+  right: 14px;
+}
+
+.portfolio-new[dir="rtl"] .project-category-new {
+  right: auto;
+  left: 12px;
+}
+
+.portfolio-new[dir="rtl"] .heading-line {
+  margin-right: 0;
+  margin-left: auto;
+}
+
+.portfolio-new[dir="rtl"] .portfolio-footer-new {
+  direction: rtl;
+}
+
+/* Light theme adjustments */
+
+.portfolio-new.light .hero-code-card,
+.portfolio-new.light .floating-object {
+  box-shadow: 0 12px 35px rgba(10, 25, 47, 0.14);
+}
+
+.portfolio-new.light .project-number,
+.portfolio-new.light .project-category-new {
+  background: rgba(10, 25, 47, 0.94);
+  color: #64ffda;
+}
+
+.portfolio-new.light .btn-primary {
+  color: #e6f1ff;
+  background: linear-gradient(110deg, #0a192f, #233554);
+}
+
+/* Stable image and card sizing */
+
+.portfolio-new .hero-photo img,
+.portfolio-new .project-image-new img {
+  display: block;
+}
+
+.portfolio-new .contact-form-new button {
+  cursor: pointer;
+}
+
+.portfolio-new .skill-card-new,
+.portfolio-new .certificate-card-new,
+.portfolio-new .service-card-new {
+  overflow-wrap: anywhere;
+}
+
+/* Avoid horizontal overflow */
+
+.portfolio-new {
+  max-width: 100%;
+}
+
+.portfolio-new .hero-container,
+.portfolio-new .content-section-new,
+.portfolio-new .stats-container,
+.portfolio-new .contact-content-new {
+  max-width: 100%;
+}
+
+@media (max-width: 760px) {
+  .portfolio-new .hero-scene {
+    overflow: visible;
+  }
+
+  .portfolio-new .hero-content {
+    width: 100%;
+  }
+
+  .portfolio-new .project-track-new {
+    width: 100%;
+  }
+
+  .portfolio-new .contact-fields-new > * {
+    width: 100%;
+  }
+
+  .portfolio-new .portfolio-footer-new {
+    flex-direction: column;
+  }
+
+  .portfolio-new .dot-nav-new button span {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .portfolio-new .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .portfolio-new .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .portfolio-new .hero-buttons > * {
+    width: 100%;
+  }
+
+  .portfolio-new .stats-container {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-new .hero-scene {
+    transform: scale(0.65);
+    transform-origin: top center;
+    margin-bottom: -130px;
+  }
+
+  .portfolio-new .contact-social-new {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+/* =========================================================
+   FINAL RESPONSIVE / 3D CANVAS SAFETY OVERRIDES
+   Appended to preserve every original declaration above.
+========================================================= */
+
+.portfolio-new .hero-scene,
+.portfolio-new .hero-model-3d,
+.portfolio-new .hero-portrait-3d {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.portfolio-new .hero-scene canvas,
+.portfolio-new .hero-model-3d canvas,
+.portfolio-new .hero-portrait-3d canvas {
+  display: block;
+  max-width: 100%;
+  touch-action: pan-y;
+}
+
+.portfolio-new .hero-photo img {
+  max-width: 100%;
+}
+
+@media (max-width: 760px) {
+  .portfolio-new .hero-scene {
+    width: 100%;
+    transform: none;
+    margin-inline: auto;
+  }
+
+  .portfolio-new .hero-scene canvas,
+  .portfolio-new .hero-model-3d canvas,
+  .portfolio-new .hero-portrait-3d canvas {
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .portfolio-new .hero-scene {
+    transform: none;
+    margin-bottom: 0;
+  }
+}
