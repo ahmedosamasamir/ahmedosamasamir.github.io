@@ -1255,17 +1255,71 @@ export const certificates = [
     titleAr:
       'مبادرة رواد مصر الرقمية (DEPI) – مطور واجهات React',
     image: one,
-    issuer: 'MCIT – Egypt',
+    issuer: 'Ministry of Communications and Information Technology (MCIT) – Egypt',
+    issuerAr: 'وزارة الاتصالات وتكنولوجيا المعلومات (MCIT) – مصر',
     date: 'April 2024 – October 2024',
-    description: 'React frontend web development training track.',
+    dateAr: 'أبريل – أكتوبر 2024',
+    field: 'Software Development – React Frontend Web Developer Track',
+    fieldAr: 'تطوير البرمجيات – مسار مطور واجهات React',
+    description:
+      'Equipped with web development essentials (HTML, CSS, JavaScript), specialized in React applications, Git/GitHub, Node.js, and containerization concepts with Docker and Kubernetes, culminating in a React and Node.js capstone project.',
     descriptionAr:
-      'برنامج تدريبي مكثف في تطوير واجهات الويب باستخدام React وتقنيات الويب الحديثة.',
+      'تغطية أساسيات تطوير الويب (HTML وCSS وJavaScript) والتخصص في تطبيقات React وGit/GitHub وNode.js ومفاهيم الحاويات مع Docker وKubernetes، وتتويج ذلك بمشروع تخرج يجمع بين React وNode.js.',
+    fullDescription:
+      'Completed the React Frontend Web Developer profile under the Software Development Track of the Digital Egypt Pioneers Initiative (DEPI). The program builds comprehensive knowledge of web essentials (HTML, CSS, JavaScript), TypeScript, Bootstrap, and UX/UI principles, alongside React engineering, clean code patterns, Node.js + Express backend fundamentals, Docker/Kubernetes awareness, unit testing, and a real-world capstone project combining React and Node.js.',
+    fullDescriptionAr:
+      'إتمام مسار React Frontend Web Developer ضمن مسار تطوير البرمجيات في مبادرة رواد مصر الرقمية (DEPI). يبني البرنامج معرفة شاملة بأساسيات الويب (HTML وCSS وJavaScript) وTypeScript وBootstrap ومبادئ UX/UI، إلى جانب تطوير تطبيقات React وأنماط الكود وأفضل الممارسات، ومقدمة في Backend باستخدام Node.js + Express، ومفاهيم Docker وKubernetes، والاختبارات والوثائق الوظيفية، وتنفيذ مشروع تخرج يجمع بين React وNode.js.',
+    curriculum: [
+      'Prompt Engineering',
+      'HTML5 Essentials',
+      'CSS Essentials & Principles of UX/UI Design',
+      'JavaScript & TypeScript',
+      'Bootstrap',
+      'Getting Started with Git and GitHub',
+      'React, Code Style, Patterns and Best Practices',
+      'Introduction to Backend: Node.js + Express',
+      'Containerization Basics using Docker (with Kubernetes awareness)',
+      'Functional Documentation & Unit Testing',
+      'Capstone Project (React + Node.js)'
+    ],
+    curriculumAr: [
+      'هندسة الأوامر (Prompt Engineering)',
+      'أساسيات HTML5',
+      'أساسيات CSS ومبادئ تصميم UX/UI',
+      'البرمجة بـ JavaScript وTypeScript',
+      'إطار العمل Bootstrap',
+      'البدء مع Git وGitHub',
+      'تطوير الواجهات بـ React وأنماط الكود وأفضل الممارسات',
+      'مقدمة في تطوير الخلفية (Backend): Node.js + Express',
+      'أساسيات الحاويات باستخدام Docker (مع الإلمام بمفاهيم Kubernetes)',
+      'التوثيق الوظيفي واختبارات الوحدات (Unit Testing)',
+      'مشروع التخرج (Capstone Project) يجمع بين React وNode.js'
+    ],
+    highlights: [
+      'Specialized in building React web applications backed by strong HTML, CSS, and JavaScript foundations',
+      'Includes Node.js + Express backend fundamentals, Git/GitHub, Docker/Kubernetes awareness, and unit testing',
+      'Demonstrates end-to-end practical execution through a React and Node.js capstone project'
+    ],
+    highlightsAr: [
+      'تخصص في بناء تطبيقات الويب بـ React مع أساس قوي في HTML وCSS وJavaScript',
+      'يشمل أساسيات Backend بـ Node.js + Express وGit/GitHub ومفاهيم Docker/Kubernetes والاختبارات',
+      'تطبيق عملي متكامل من خلال مشروع تخرج يجمع بين React وNode.js'
+    ],
     skills: [
       'React',
       'JavaScript',
-      'HTML',
-      'CSS',
-      'Frontend Development'
+      'TypeScript',
+      'HTML5',
+      'CSS3',
+      'Bootstrap',
+      'UX/UI Principles',
+      'Node.js',
+      'Express.js',
+      'Git & GitHub',
+      'Docker',
+      'Kubernetes',
+      'Unit Testing',
+      'Prompt Engineering'
     ]
   },
   {
@@ -1275,16 +1329,67 @@ export const certificates = [
     titleAr:
       'مبادرة رواد مصر الرقمية (DEPI) – مطور Full Stack .NET',
     image: five,
-    issuer: 'MCIT – Egypt',
+    issuer: 'Ministry of Communications and Information Technology (MCIT) – Egypt',
+    issuerAr: 'وزارة الاتصالات وتكنولوجيا المعلومات (MCIT) – مصر',
     date: 'June 2025 – December 2025',
-    description: 'Full Stack .NET Web Developer training track.',
+    dateAr: 'يونيو 2025 – ديسمبر 2025',
+    field: 'Software Development – Full Stack .NET Web Developer Track',
+    fieldAr: 'تطوير البرمجيات – مسار مطور الويب المتكامل .NET',
+    description:
+      'Full-stack .NET training covering C#, SQL Server, HTML5/JavaScript/CSS3, .NET Core Web API, Developing .NET Core MVC Web Applications, Docker basics, unit testing, and a capstone project.',
     descriptionAr:
-      'مسار تدريبي لتطوير تطبيقات الويب المتكاملة باستخدام تقنيات .NET.',
+      'تدريب متكامل في .NET يغطي C# وSQL Server وHTML5/JavaScript/CSS3 و.NET Core Web API وتطوير تطبيقات .NET Core MVC وأساسيات Docker واختبارات الوحدات ومشروع التخرج.',
+    fullDescription:
+      'Completed the Full Stack .NET Web Developer profile under the Software Development Track of the Digital Egypt Pioneers Initiative (DEPI). Rooted in .NET technologies for data-driven applications, the study plan covers SQL Server programming, C#, HTML5, JavaScript, and CSS3, alongside .NET Core Web API, Developing .NET Core MVC Web Applications, Docker containerization basics, functional documentation and unit testing, and a capstone project.',
+    fullDescriptionAr:
+      'إتمام مسار Full Stack .NET Web Developer ضمن مسار تطوير البرمجيات في مبادرة رواد مصر الرقمية (DEPI). يرتكز البرنامج على تقنيات .NET لبناء التطبيقات المعتمدة على البيانات، ويغطي برمجة SQL Server ولغة C# وتقنيات HTML5 وJavaScript وCSS3، إلى جانب .NET Core Web API وتطوير تطبيقات .NET Core MVC وأساسيات Docker والتوثيق الوظيفي واختبارات الوحدات ومشروع التخرج.',
+    curriculum: [
+      'Prompt Engineering',
+      'Introduction to SQL Server Programming',
+      'Getting Started with Git and GitHub',
+      'Programming in C#',
+      'Programming in HTML5, JavaScript & CSS3',
+      'Functional Documentation & Unit Testing',
+      'Containerization Basics using Docker',
+      '.NET Core Web API',
+      'Developing .NET Core MVC Web Applications',
+      'Capstone Project'
+    ],
+    curriculumAr: [
+      'هندسة الأوامر (Prompt Engineering)',
+      'مقدمة في برمجة SQL Server',
+      'البدء مع Git وGitHub',
+      'البرمجة بلغة C#',
+      'البرمجة بـ HTML5 وJavaScript وCSS3',
+      'التوثيق الوظيفي واختبارات الوحدات (Unit Testing)',
+      'أساسيات الحاويات باستخدام Docker',
+      'تطوير الخدمات والواجهات عبر .NET Core Web API',
+      'تطوير تطبيقات الويب باستخدام .NET Core MVC',
+      'مشروع التخرج (Capstone Project)'
+    ],
+    highlights: [
+      'Strong backend foundation in C#, SQL Server, .NET Core Web API, and .NET Core MVC',
+      'Balanced full-stack capability with HTML5, JavaScript, and CSS3',
+      'Includes Docker basics, Git/GitHub, unit testing, and a capstone project'
+    ],
+    highlightsAr: [
+      'أساس قوي في الخلفية والبيانات عبر C# وSQL Server و.NET Core Web API و.NET Core MVC',
+      'قدرات متكاملة (Full Stack) مدعومة بـ HTML5 وJavaScript وCSS3',
+      'يتضمن أساسيات Docker وGit/GitHub واختبارات الوحدات ومشروع التخرج'
+    ],
     skills: [
       'C#',
-      '.NET',
-      'ASP.NET Core',
-      'Full Stack'
+      '.NET Core',
+      '.NET Core Web API',
+      '.NET Core MVC',
+      'SQL Server',
+      'HTML5',
+      'CSS3',
+      'JavaScript',
+      'Git & GitHub',
+      'Docker',
+      'Unit Testing',
+      'Prompt Engineering'
     ]
   },
   {
@@ -1293,15 +1398,49 @@ export const certificates = [
     titleAr: 'أساسيات الشبكات (Networking Basics)',
     image: four,
     issuer: 'Cisco Networking Academy',
+    issuerAr: 'أكاديمية سيسكو للشبكات (Cisco Networking Academy)',
     date: 'November 30, 2023',
+    dateAr: '30 نوفمبر 2023',
+    field: 'Computer Networking Fundamentals',
+    fieldAr: 'أساسيات شبكات الحاسب',
     description:
       'Network communication, network types and components, standards and protocols, Ethernet, IPv4/IPv6, router connectivity, and troubleshooting.',
     descriptionAr:
       'مفاهيم الاتصال وأنواع ومكونات الشبكات والمعايير والبروتوكولات وEthernet وعناوين IPv4/IPv6 واتصال أجهزة التوجيه واستكشاف أعطال الاتصال.',
+    fullDescription:
+      'Completed the Networking Basics course through Cisco Networking Academy, covering how networks transmit data, LAN/WAN concepts, Ethernet operations, IPv4 and IPv6 addressing, connecting end devices and routers, and systematic network troubleshooting.',
+    fullDescriptionAr:
+      'إتمام دورة أساسيات الشبكات (Networking Basics) من أكاديمية سيسكو للشبكات، وتغطية كيفية نقل البيانات عبر الشبكات، ومفاهيم LAN/WAN، وعمل Ethernet، وعنونة IPv4 وIPv6، وتوصيل الأجهزة وأجهزة التوجيه، ومنهجية استكشاف الأعطال.',
+    curriculum: [
+      'Network Communication, Media, Topologies & LAN/WAN Types',
+      'Networking Standards, Protocols & Network Devices',
+      'Ethernet Switching & IPv4 / IPv6 Addressing',
+      'Connecting End Devices & Routers to the Network',
+      'Network Testing, Verification & Troubleshooting'
+    ],
+    curriculumAr: [
+      'مبادئ الاتصال، وسائط النقل، الطوبولوجيا، وأنواع الشبكات LAN/WAN',
+      'المعايير والبروتوكولات الشبكية ومكونات وأجهزة الشبكة',
+      'التبديل عبر Ethernet وأساسيات عنونة IPv4 وIPv6',
+      'توصيل الأجهزة الطرفية وأجهزة التوجيه (Routers) بالشبكة',
+      'اختبار الشبكة، التحقق من الاتصال، واستكشاف الأعطال وإصلاحها'
+    ],
+    highlights: [
+      'Earned through Cisco Networking Academy',
+      'Builds foundational networking and connectivity troubleshooting skills',
+      'Supports web application deployment, server communication, and IT awareness'
+    ],
+    highlightsAr: [
+      'صادرة عن أكاديمية سيسكو للشبكات (Cisco Networking Academy)',
+      'تؤسس لفهم بنية الشبكات وتشخيص مشكلات الاتصال الأساسية',
+      'تدعم فهم نشر التطبيقات والاتصال بالخوادم والبيئات الشبكية'
+    ],
     skills: [
-      'Networking',
+      'Networking Basics',
+      'LAN/WAN',
       'Ethernet',
       'IPv4 / IPv6',
+      'Router Connectivity',
       'Troubleshooting'
     ]
   }

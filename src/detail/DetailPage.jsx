@@ -30,7 +30,9 @@ import {
   FaTasks,
   FaLightbulb,
   FaChartLine,
-  FaInfoCircle
+  FaInfoCircle,
+  FaListUl,
+  FaCheckCircle
 } from 'react-icons/fa';
 import { DarkModeContext } from '../DarkModeContext/DarkModeContext';
 import { LanguageContext } from '../LanguageContext/LanguageContext';
@@ -372,6 +374,14 @@ export default function DetailPage({ type }) {
   const technicalBreakdown = caseStudy?.technicalBreakdown || [];
   const challenges = caseStudy?.challengesAndSolutions || [];
 
+  const curriculumList = ar
+    ? (item.curriculumAr || item.curriculum || [])
+    : (item.curriculum || item.curriculumAr || []);
+
+  const highlightsList = ar
+    ? (item.highlightsAr || item.highlights || [])
+    : (item.highlights || item.highlightsAr || []);
+
   return (
     <main className={`detail-page ${darkMode ? 'dark' : 'light'}`} dir={ar ? 'rtl' : 'ltr'}>
       <div className="ambient-orb orb-1" aria-hidden="true" />
@@ -617,36 +627,89 @@ export default function DetailPage({ type }) {
                   )}
                 </>
               )}
-
             </>
           ) : (
             <>
               <div className="detail-meta">
-                {item.issuer && (
+                {(item.issuer || item.issuerAr) && (
                   <div className="meta-item">
                     <FaAward className="meta-icon" />
                     <div>
                       <span className="meta-label">{ar ? 'الجهة المانحة' : 'Issuer'}</span>
-                      <strong className="meta-value">{item.issuer}</strong>
+                      <strong className="meta-value">
+                        {ar ? (item.issuerAr || item.issuer) : (item.issuer || item.issuerAr)}
+                      </strong>
                     </div>
                   </div>
                 )}
 
-                {item.date && (
+                {(item.field || item.fieldAr) && (
+                  <div className="meta-item">
+                    <FaLayerGroup className="meta-icon" />
+                    <div>
+                      <span className="meta-label">{ar ? 'المسار / التخصص' : 'Track / Field'}</span>
+                      <strong className="meta-value">
+                        {ar ? (item.fieldAr || item.field) : (item.field || item.fieldAr)}
+                      </strong>
+                    </div>
+                  </div>
+                )}
+
+                {(item.date || item.dateAr) && (
                   <div className="meta-item">
                     <FaCalendarAlt className="meta-icon" />
                     <div>
                       <span className="meta-label">{ar ? 'التاريخ' : 'Date'}</span>
-                      <strong className="meta-value">{item.date}</strong>
+                      <strong className="meta-value">
+                        {ar ? (item.dateAr || item.date) : (item.date || item.dateAr)}
+                      </strong>
                     </div>
                   </div>
                 )}
               </div>
 
-              {(item.description || item.descriptionAr) && (
+              {(item.fullDescription || item.fullDescriptionAr || item.description || item.descriptionAr) && (
                 <div className="detail-section">
-                  <h2>{ar ? 'الوصف' : 'Description'}</h2>
-                  <p>{ar ? (item.descriptionAr || item.description) : (item.description || item.descriptionAr)}</p>
+                  <h2>{ar ? 'نبذة تفصيلية عن الشهادة' : 'Certificate Overview'}</h2>
+                  <p>
+                    {ar
+                      ? (item.fullDescriptionAr || item.descriptionAr || item.fullDescription || item.description)
+                      : (item.fullDescription || item.description || item.fullDescriptionAr || item.descriptionAr)}
+                  </p>
+                </div>
+              )}
+
+              {Array.isArray(curriculumList) && curriculumList.length > 0 && (
+                <div className="detail-section">
+                  <h2>
+                    <FaListUl style={{ marginInlineEnd: '8px' }} />
+                    {ar ? 'المحاور والمحتوى التدريبي' : 'Training Curriculum & Topics'}
+                  </h2>
+                  <ul className="features-list">
+                    {curriculumList.map((topic, index) => (
+                      <li key={`${topic}-${index}`} style={{ '--i': index }}>
+                        <span className="bullet-dot" aria-hidden="true" />
+                        <span>{topic}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {Array.isArray(highlightsList) && highlightsList.length > 0 && (
+                <div className="detail-section">
+                  <h2>
+                    <FaCheckCircle style={{ marginInlineEnd: '8px' }} />
+                    {ar ? 'أبرز تفاصيل البرنامج' : 'Key Program Highlights'}
+                  </h2>
+                  <ul className="features-list">
+                    {highlightsList.map((point, index) => (
+                      <li key={`${point}-${index}`} style={{ '--i': index }}>
+                        <span className="bullet-dot" aria-hidden="true" />
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               )}
             </>
