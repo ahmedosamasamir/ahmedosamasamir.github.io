@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/static/css/main.da461ac2.css",
+    "main.js": "/static/js/main.5b7d3588.js",
+    "static/js/453.1e696f8b.chunk.js": "/static/js/453.1e696f8b.chunk.js",
+    "static/media/Engoy.png": "/static/media/Engoy.f0f21d92c277e40ab50a.png",
+    "static/media/ahmed-3d-cutout.png": "/static/media/ahmed-3d-cutout.21c4c774c21a69bcb8dc.png",
+    "static/media/EgyGuide.png": "/static/media/EgyGuide.194a076d0c536f5b1d47.png",
+    "static/media/JobPortal.png": "/static/media/JobPortal.1f35ffffa61e8c4680a9.png",
+    "static/media/ElAnisCare.png": "/static/media/ElAnisCare.76a6b2ec2b46c0830d10.png",
+    "static/media/PlantDisease.jpg": "/static/media/PlantDisease.1824454f9ce7a1cfb083.jpg",
+    "static/media/AllTechno.png": "/static/media/AllTechno.fa101463bbb331a934f5.png",
+    "static/media/logo.jpg": "/static/media/logo.11db7091f9291112c46e.jpg",
+    "static/media/AHMED_OSAMA_CV.pdf": "/static/media/AHMED_OSAMA_CV.56b11b29dbf8a4d20ec7.pdf",
+    "static/media/NileCare.jpg": "/static/media/NileCare.f756071c461166a858bd.jpg",
+    "static/media/5.jpeg": "/static/media/5.078a6925129210ad20e8.jpeg",
+    "static/media/4.jpg": "/static/media/4.66c3d1b7cdfde7594645.jpg",
+    "static/media/1.jpg": "/static/media/1.25ab1f3e1560f938d3f9.jpg",
+    "index.html": "/index.html",
+    "main.da461ac2.css.map": "/static/css/main.da461ac2.css.map",
+    "main.5b7d3588.js.map": "/static/js/main.5b7d3588.js.map",
+    "453.1e696f8b.chunk.js.map": "/static/js/453.1e696f8b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.da461ac2.css",
+    "static/js/main.5b7d3588.js"
+  ]
+}
