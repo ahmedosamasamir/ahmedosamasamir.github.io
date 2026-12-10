@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Redirecting...</title>
+    <script>
+      (function () {
+        var location = window.location;
+        var path = location.pathname;
+
+        var redirect =
+          location.protocol +
+          '//' +
+          location.host +
+          '/?/' +
+          path.replace(/^\/+/, '') +
+          (location.search
+            ? '&' + location.search.slice(1)
+            : '') +
+          location.hash;
+
+        location.replace(redirect);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting...</p>
+  </body>
+</html>
